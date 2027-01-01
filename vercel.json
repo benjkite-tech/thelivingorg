@@ -1,0 +1,41 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "redirects": [
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "host",
+          "value": "thecontinuousorg.vercel.app"
+        }
+      ],
+      "destination": "https://benkite.co/tinkering/continuous-org",
+      "permanent": false
+    },
+    {
+      "source": "/:path((?!tinkering/continuous-org(?:/|$)).*)",
+      "has": [
+        {
+          "type": "host",
+          "value": "thecontinuousorg.vercel.app"
+        }
+      ],
+      "destination": "https://benkite.co/tinkering/continuous-org/:path",
+      "permanent": false
+    }
+  ],
+  "rewrites": [
+    {
+      "source": "/tinkering/continuous-org",
+      "destination": "/"
+    },
+    {
+      "source": "/tinkering/continuous-org/",
+      "destination": "/"
+    },
+    {
+      "source": "/tinkering/continuous-org/:path+",
+      "destination": "/:path+"
+    }
+  ]
+}
