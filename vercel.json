@@ -27,11 +27,15 @@
   "rewrites": [
     {
       "source": "/tinkering/continuous-org",
-      "destination": "/index.html"
+      "destination": "/"
     },
     {
-      "source": "/tinkering/continuous-org/:path*",
-      "destination": "/:path*"
+      "source": "/tinkering/continuous-org/",
+      "destination": "/"
+    },
+    {
+      "source": "/tinkering/continuous-org/:path+",
+      "destination": "/:path+"
     }
   ]
 }
